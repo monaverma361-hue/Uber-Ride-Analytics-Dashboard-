@@ -67,7 +67,4 @@ class Overview:
            booking.append(item[1])
         return month, booking 
 
-# obj= Overview()
-# location, booking_count = obj.booking_by_pickup()
-# print(location)
-# print(booking_count)
+
