@@ -1,0 +1,72 @@
+Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+CSV and data files
+
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+Jupyter Notebooks
+
+*.ipynb
+.ipynb_checkpoints/
+
+Python cache files
+
+pycache/
+*.py[cod]
+*.pyo
+
+Virtual environments
+
+venv/
+.venv/
+env/
+
+IDE and editor files
+
+.vscode/
+.idea/
+
+macOS system files
+
+.DS_Store
+.AppleDouble
+
+Logs
+
+*.log
+
+Temporary files
+
+*.tmp
+*.bak
+*.swp
+
+Streamlit
+
+.streamlit/secrets.toml
+
+Model files
+
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+Build files
+
+build/
+dist/
+*.egg-info/
